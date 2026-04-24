@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Mövenpick Luxury Theme -->
+    <color name="gold_primary">#FFD4AF37</color>
+    
+    <!-- Background Colors -->
+    <color name="bg_secondary">#FFF5F5F5</color>
+    <color name="bg_card">#FFFFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#FF212121</color>
+    <color name="text_secondary">#FF757575</color>
+    <color name="text_hint">#FFBDBDBD</color>
+    
+    <!-- Status Colors -->
+    <color name="success_green">#FF4CAF50</color>
+    <color name="warning_yellow">#FFFFC107</color>
+    <color name="error_red">#FFF44336</color>
+    
+    <!-- Divider -->
+    <color name="divider">#FFE0E0E0</color>
+    
+    <!-- Chip Colors -->
+    <color name="chip_background">#FFF5F5F5</color>
+    
+    <!-- Restaurant Theme Colors -->
+    <color name="red_dark">#FF8B0000</color>
+    <color name="red_medium">#FFA52A2A</color>
+</resources>

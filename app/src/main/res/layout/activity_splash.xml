@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/red_dark">
+
+    <!-- Center Logo -->
+    <ImageView
+        android:id="@+id/logo_image"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/splash"
+        android:scaleType="fitCenter"
+        android:alpha="0.9"
+        android:background="@null"
+        android:padding="0dp"
+        android:adjustViewBounds="true"
+        android:cropToPadding="false" />
+
+</RelativeLayout>
+
